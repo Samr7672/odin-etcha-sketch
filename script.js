@@ -16,7 +16,7 @@ btn.addEventListener("click",()=>{
         alert("limit exceeded please specify number between 0 to 100")
     }
     else if(numberofsquare<0){
-        alert('please give a positive numer betweeen 0 and 100')
+        alert('please give a positive number betweeen 0 and 100')
     }else{
         container.innerHTML="";
         createGrid(numberofsquare);
@@ -30,14 +30,17 @@ function createGrid(size){
     for(let i=0; i<size*size;i++){
         const grid=document.createElement("div");
 
-
+        
         grid.style.width= grid.style.height=`${squareSize}px`;
     
         grid.classList.add("grid-item");
         container.appendChild(grid);
 
         grid.addEventListener("mousemove",() =>{
-            grid.style.backgroundColor="black"
+            let r=Math.floor(Math.random()*256);
+            let g=Math.floor(Math.random()*256);
+            let b=Math.floor(Math.random()*256);
+            grid.style.backgroundColor=`rgb(${r},${g},${b})`
         })
 
     
