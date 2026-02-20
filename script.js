@@ -29,7 +29,7 @@ function createGrid(size){
     
     for(let i=0; i<size*size;i++){
         const grid=document.createElement("div");
-
+       
         
         grid.style.width= grid.style.height=`${squareSize}px`;
     
